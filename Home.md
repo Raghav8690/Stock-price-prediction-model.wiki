@@ -8,4 +8,3 @@ Welcome to the Wiki for the Stock Price Prediction model using LSTM (Long Short-
 ### [Usage](Usage)
 ### [Evaluation_Metrics](Evaluation_Metrics)
 ### [Contributing](Contributing)
-### [FAQs](FAQs)
