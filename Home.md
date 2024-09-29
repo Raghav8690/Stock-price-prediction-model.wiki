@@ -3,9 +3,9 @@ Welcome to the Wiki for the Stock Price Prediction model using LSTM (Long Short-
 ## Table of Contents
 ### [Overview](Overview)
 ### [Installation](Installation)
-### [Data Preparation](Data Preparation)
-### [Model Architecture](Model Architecture)
+### [Data_Preparation](Data Preparation)
+### [Model_Architecture](Model Architecture)
 ### [Usage](Usage)
-### [Evaluation Metrics](Evaluation Metrics)
+### [Evaluation_Metrics](Evaluation Metrics)
 ### [Contributing](Contributing)
 ### [FAQs](FAQs)
